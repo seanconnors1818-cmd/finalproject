@@ -1,0 +1,122 @@
+/* GLOBAL RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* BODY */
+body {
+  font-family: 'Segoe UI', Arial, sans-serif; /* Modern stack */
+  background-color: #f7f7f7;
+  color: #222;
+  line-height: 1.8;
+}
+
+/* HEADER */
+header {
+  background: #222;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+/* NAVIGATION */
+nav ul {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  background: #333;
+}
+
+nav ul li {
+  margin: 5px;
+}
+
+/* Specific styling for nav links only */
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  padding: 10px 15px;
+  display: block;
+  border: none; /* Removes the button border from nav links */
+  border-radius: 0;
+}
+
+nav ul li a:hover {
+  background: #555;
+  color: white;
+}
+
+/* MAIN CONTENT */
+main {
+  max-width: 900px;
+  margin: 20px auto;
+  padding: 20px;
+  background: white;
+  border-radius: 6px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1); /* Subtle depth */
+}
+
+/* Article Link (Button Style) 
+   Targeting <a> tags inside <main> only to avoid nav conflict */
+main a {
+  display: inline-block; /* Ensures padding/margin works properly */
+  color: #000;              
+  text-decoration: none;    
+  padding: 8px 16px;        
+  border: 1px solid #000;   
+  border-radius: 4px;       
+  margin: 10px 0;
+  transition: background-color 0.3s, color 0.3s; 
+}
+
+main a:hover {
+  background-color: #000;   
+  color: #fff;             
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #222;
+  color: white;
+  margin-top: 40px;
+  
+}
+
+/* VIDEO */
+iframe {
+  width: 100%;
+  max-width: 100%; /* Prevents horizontal scrolling on small screens */
+  height: 450px;   /* Increased for better viewability */
+  border: none;
+  margin: 20px 0;
+  border-radius: 4px;
+}
+/* Target the specific link inside the footer */
+footer p a {
+    color: white !important;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Optional: hover effect */
+footer p a:hover {
+    color: #ff6600 !important;
+}
+
+
+/* Responsive adjustments for small screens */
+@media (max-width: 600px) {
+  nav ul {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  iframe {
+    height: 250px;
+  }
+}
